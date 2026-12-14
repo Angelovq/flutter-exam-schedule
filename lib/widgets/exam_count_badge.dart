@@ -19,7 +19,8 @@ class ExamCountBadge extends StatelessWidget {
         'Вкупно испити: $count',
         textAlign: TextAlign.center,
         style: const TextStyle(
-        color: const Color(0xFFD66A9A),          fontSize: 16,
+          color: Colors.white,
+          fontSize: 16,
           fontWeight: FontWeight.bold,
         ),
       ),
